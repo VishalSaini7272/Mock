@@ -1,0 +1,146 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+   
+}
+
+.logo{
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.nav-links{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap:20px
+}
+
+.nav-links li a {
+    /* color: #fff; */
+    text-decoration: none;
+}
+
+.auth-btns button{
+    margin-left:  10px;
+    padding: 6px 14px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.menu-toggle{
+    display: none;
+    font-size: 25px;
+    cursor: pointer;;
+}
+
+
+.nav-buttons button{
+    margin-left:10px;
+    padding:8px 16px;
+    border:none;
+    background-color: lightblue;
+    
+    border-radius:5px;
+    cursor: pointer;
+
+}
+
+.nav-buttons button:hover{
+    background: rgb(44, 181, 226);
+}
+
+.auth-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px
+}
+
+.form {
+    display: none;
+    background: white;
+    padding: 25px;
+    width: 100%;
+    max-width: 350px;
+    border-radius: 10px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+.form.active {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.form h2{
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.form input{
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid black;
+    border-radius: 5px;
+
+}
+
+.form button{
+    width: 100%;
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.form{
+    text-align: center;
+    margin-top: 15px;
+}
+
+.form span{
+    color: #2563eb;
+    cursor: pointer;
+
+}
+
+
+@media (max-width:768px){
+
+    .menu-toggle{
+        display: block;
+    }
+
+    .nav-links{
+        flex-direction: column;
+        position: absolute;
+        top:60px;
+        right:0;
+        width: 100%;
+        display: none;
+        padding: 16px 0;
+
+    }
+
+    .nav-links.active{
+        display: flex;
+    }
+    
+
+    .auth-btns button{
+        margin: 10px 0;
+    }
+}
